@@ -5,13 +5,13 @@ dotenv.config({ path: ".env.local" });
 
 async function seed() {
   try {
-    const { connectDB } = await import("../src/lib/db.ts");
-    const { User } = await import("../src/models/User.ts");
-    const { Vehicle } = await import("../src/models/Vehicle.ts");
-    const { Route } = await import("../src/models/Route.ts");
-    const { Trip } = await import("../src/models/Trip.ts");
-    const { Booking } = await import("../src/models/Booking.ts");
-    const { TrackingLocation } = await import("../src/models/TrackingLocation.ts");
+    const { connectDB } = await import("../src/lib/db");
+    const { User } = await import("../src/models/User");
+    const { Vehicle } = await import("../src/models/Vehicle");
+    const { Route } = await import("../src/models/Route");
+    const { Trip } = await import("../src/models/Trip");
+    const { Booking } = await import("../src/models/Booking");
+    const { TrackingLocation } = await import("../src/models/TrackingLocation");
 
     console.log("Connecting to DB...");
     await connectDB();
