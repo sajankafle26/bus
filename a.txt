@@ -1,0 +1,12 @@
+admin	admin@sabarinepal.com	System Admin
+operator	operator@sabarinepal.com	Baba Adventure
+operator	operator2@sabarinepal.com	Sajha Yatayat
+driver	driver@sabarinepal.com	Shyam Driver
+driver	driver2@sabarinepal.com	Gopal Driver
+counter	counter@sabarinepal.com	Ram Counter (linked to Baba Adventure)
+counter	counter2@sabarinepal.com	Sita Counter (linked to Sajha Yatayat)
+passenger	passenger@sabarinepal.com	Ram Passenger
+passenger	passenger2@sabarinepal.com	Hari Passenger
+passenger	passenger3@sabarinepal.com	Gita Passenge
+
+Credentials (all password: password123)
